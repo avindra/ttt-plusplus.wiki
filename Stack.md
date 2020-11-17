@@ -16,9 +16,15 @@ This project is built using Visual Studio 2008, and set up using the statically 
 
 Nowadays, the build is only supported on Linux for Qt5, but porting it back to Windows shouldn't be too hard.
 
-## Working with Cmake
+## References
+
+### CMake
 
 CMake is often paired with Qt, but for someone who knows only C++, learning another build system is a great chore and often a roadblock. I found the following repos helpful in understanding how to use CMake with Qt:
 
  * More developed: https://github.com/giddie/qt-cmake-template
  * Ultra minimal: https://github.com/jasondegraw/Qt-CMake-HelloWorld
+
+### Qt
+
+ * `#include` cheatsheet http://osrf-distributions.s3.amazonaws.com/gazebo/api/dev/qt_8h.html
