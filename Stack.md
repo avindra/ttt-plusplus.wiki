@@ -12,10 +12,6 @@ Historically speaking, in 2010 I chose [Qt](https://en.wikipedia.org/wiki/Qt_(so
 
 Qt was also relicensed to LGPL, which enabled me to use the framework free of charge.
 
-This project is built using Visual Studio 2008, and set up using the statically linked 32-bit libraries for Qt 4.
-
-Nowadays, the build is only supported on Linux for Qt5, but porting it back to Windows shouldn't be too hard.
-
 ## References
 
 ### CMake
@@ -26,5 +22,10 @@ CMake is often paired with Qt, but for someone who knows only C++, learning anot
  * Ultra minimal: https://github.com/jasondegraw/Qt-CMake-HelloWorld
 
 ### Qt
-
  * `#include` cheatsheet http://osrf-distributions.s3.amazonaws.com/gazebo/api/dev/qt_8h.html
+
+## :warning: Legacy build info
+
+This project was built using Visual Studio 2008, and set up using the statically linked 32-bit libraries for Qt 4. The [final Visual Studio 2008 codebase](https://github.com/avindra/ttt-plusplus/tree/9e9e823250697962dce8c8de5170f9c3f9d1db79) can be located using Git.
+
+Nowadays, the build only runs on Linux w/ Qt5, but porting it back to Windows shouldn't be hard (few more lines in `CMakeLists`, referenced repos have good examples for Windows exes including icons).
