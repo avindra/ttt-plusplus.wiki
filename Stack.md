@@ -2,7 +2,11 @@
 
 You need `cmake` and `make` installed (and the development packages for Qt).
 
-To build the project, just run `make`. The executable will be built somewhere in the `build` folder.
+To build the project, just run `make`.  (The executable will be built somewhere in the `build` folder.)
+
+You can play the build with `make play`.
+
+`make clean && make build && make play` is a good 1 liner to run after changing the source code.
 
 ## Native platform stack
 
