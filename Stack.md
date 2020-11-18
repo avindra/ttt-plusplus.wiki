@@ -27,7 +27,7 @@ CMake is often paired with Qt, but for someone who knows only C++, learning anot
 
 ### Qt
  * `#include` cheatsheet http://osrf-distributions.s3.amazonaws.com/gazebo/api/dev/qt_8h.html
- * Install [qt-creator](https://www.qt.io/product/development-tools) which can be used to edit [winmain.ui](https://github.com/avindra/ttt-plusplus/blob/src/Src/winmain.ui) which is the `QMainWindow` for the application.
+ * Install [qt-creator](https://www.qt.io/product/development-tools) (available [everywhere](https://repology.org/project/qtcreator/versions)) which can be used to edit [winmain.ui](https://github.com/avindra/ttt-plusplus/blob/src/Src/winmain.ui) which is the `QMainWindow` for the application.
 
 ## :warning: Legacy build info
 
