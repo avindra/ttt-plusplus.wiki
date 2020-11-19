@@ -8,26 +8,34 @@ You can play the build with `make play`.
 
 `make clean && make build && make play` is a good 1 liner to run after changing the source code.
 
-## Native platform stack
+## Development in C++
 
-Developing C++ apps with GUI's is still difficult and lacking in documentation. Thankfully, there are some well-documented frameworks such as Qt which ease this process and make your projects portable.
+Developing C++ apps with GUI's has become easier over time. There are well-documented and well tested frameworks such as Qt that help make your projects portable.
 
 Historically speaking, in 2010 I chose [Qt](https://en.wikipedia.org/wiki/Qt_(software)) over wxWidgets because wx was incredibly difficult to set up and was painful to use. Qt was similarly a challenge to set up, but once it was set up, it was easy to use.
 
-Qt was also relicensed to LGPL, which enabled me to use the framework free of charge.
+Qt was also relicensed to LGPL, which makes it useful for this and many other projects.
+
+## :calendar: 2020 Refresh
+
+The moving C++ standard (this project uses `C++17`) has made C++ a better language, as is the case with all modern programming languages. In 2020, I revisited the project to clean up some of the curmudgeony `memcpy` calls and other unsafe looking code. I was pretty surprised that C++ can be as expressive as it is with the latest standard. I am impressed with the new features, and I haven't since run into that dreaded "array decay" problem that can lead to dazed and confused refactoring sessions.
 
 ## References
 
-### CMake
+### :gear: CMake
 
 CMake is often paired with Qt, but for someone who knows only C++, learning another build system is a great chore and often a roadblock. I found the following repos helpful in understanding how to use CMake with Qt:
 
  * More developed: https://github.com/giddie/qt-cmake-template
  * Ultra minimal: https://github.com/jasondegraw/Qt-CMake-HelloWorld
 
-### Qt
+### :green_book: Qt
  * `#include` cheatsheet http://osrf-distributions.s3.amazonaws.com/gazebo/api/dev/qt_8h.html
  * Install [qt-creator](https://www.qt.io/product/development-tools) (available [everywhere](https://repology.org/project/qtcreator/versions)) which can be used to edit [winmain.ui](https://github.com/avindra/ttt-plusplus/blob/src/Src/winmain.ui) which is the `QMainWindow` for the application.
+
+### :o: Tic-tac-toe
+
+ * [Page 6](https://onlinelibrary.wiley.com/doi/epdf/10.1207/s15516709cog1704_3) of the linked 31-page paper has the expert algorithm. The rest of the [Crowley Siegler paper](https://onlinelibrary.wiley.com/doi/abs/10.1207/s15516709cog1704_3) has related data on Tic-Tac-Toe games.
 
 ## :warning: Legacy build info
 
