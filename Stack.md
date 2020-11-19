@@ -8,7 +8,7 @@ As a reminder, here's is the basic form of the idiomatic cmake build: `mkdir -p 
 
 ----
 
-A `Makefile` exists which can drive CMake to get the fastest possible build with sane defaults. Here is the suggested usage:
+A [`Makefile`](https://github.com/avindra/ttt-plusplus/blob/src/Makefile) exists which can drive CMake to get the fastest possible build with sane defaults. Here is the suggested usage:
 
 To build the project, run `make`. An executable will be built somewhere in the `build` folder.
 
