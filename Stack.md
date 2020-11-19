@@ -1,12 +1,20 @@
 ## Building
 
-You need `cmake` and `make` installed (and the development packages for Qt).
+You need `cmake` (and the development packages for Qt)
 
-To build the project, just run `make`.  (The executable will be built somewhere in the `build` folder.)
+:information_source:  If you are familiar with the [CMake build environment](https://cmake.org/cmake/help/latest/), go ahead and use it directly.
+
+As a reminder, here's is the basic form of the idiomatic cmake build: `mkdir -p build && cd build && cmake .. && make`
+
+----
+
+A `Makefile` exists which can drive CMake to get the fastest possible build with sane defaults. Here is the suggested usage:
+
+To build the project, run `make`. An executable will be built somewhere in the `build` folder.
 
 You can play the build with `make play`.
 
-`make clean && make build && make play` is a good 1 liner to run after changing the source code.
+If you want to change code, I suggest: `make clean && make build && make play` after making changes.
 
 ## Development in C++
 
