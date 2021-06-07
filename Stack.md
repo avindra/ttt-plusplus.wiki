@@ -43,7 +43,7 @@ CMake is often paired with Qt, but for someone who knows only C++, learning anot
 
 ### :o: Tic-tac-toe
 
- * [Page 6](https://onlinelibrary.wiley.com/doi/epdf/10.1207/s15516709cog1704_3) of the linked 31-page paper has the expert algorithm. The rest of the [Crowley Siegler paper](https://doi.org/10.1207/s15516709cog1704_3) has related data on Tic-Tac-Toe games.
+ * [Page 6](https://onlinelibrary.wiley.com/doi/epdf/10.1207/s15516709cog1704_3) (pp. 536) of the linked 31-page paper has the expert algorithm. The rest of the [Crowley Siegler paper](https://doi.org/10.1207/s15516709cog1704_3) has related data on Tic-Tac-Toe games.
 
 ## :warning: Legacy build info
 
